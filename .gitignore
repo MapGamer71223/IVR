@@ -1,0 +1,78 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+.venv/
+venv/
+env/
+
+# VS Code
+
+.vscode/
+
+# Environment Variables
+
+.env
+.env.*
+
+# Python Version
+
+.python-version
+
+# Logs
+
+*.log
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Build / Cache
+
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Docker
+
+docker-compose.override.yml
+
+# Local Runtime / Temp Files
+
+tmp/
+temp/
+
+# Audio / Generated Files
+
+*.wav
+*.mp3
+*.pcm
+
+# Vosk Model
+
+vosk-model-*/
+
+# Tenant Runtime Data (optional)
+
+tenants/*/runtime/
+tenants/*/cache/
+
+# Secrets / Keys
+
+*.pem
+*.key
+*.crt
+
+# IDEs
+
+.idea/
+
+# Misc
+
+*.bak
+*.swp
